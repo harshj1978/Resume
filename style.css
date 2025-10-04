@@ -1,0 +1,133 @@
+/* === Bold Masculine Resume Theme (Charcoal + Cyan) === */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600&display=swap');
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(120deg, #0b0c10, #1f2833);
+  color: #eaeaea;
+  scroll-behavior: smooth;
+}
+
+h1, h2 {
+  color: #66fcf1;
+  letter-spacing: 0.5px;
+}
+
+section {
+  max-width: 960px;
+  margin: auto;
+  padding: 2rem 1rem;
+  position: relative;
+}
+
+/* === Hero Section === */
+.hero {
+  background: linear-gradient(135deg, #0b0c10, #045de9, #09c6f9);
+  text-align: center;
+  padding: 4rem 1rem 3rem;
+  border-bottom-left-radius: 3rem;
+  border-bottom-right-radius: 3rem;
+  color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0.3rem;
+  color: #ffffff;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.85;
+  color: #d1e8ff;
+}
+
+.btn {
+  background: #45a29e;
+  color: #0b0c10;
+  padding: 0.8rem 1.8rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  transition: 0.3s ease;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: #66fcf1;
+  transform: translateY(-2px);
+}
+
+/* === Card Layout === */
+.card {
+  background: #1f2833;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-left: 4px solid #45a29e;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 25px rgba(0, 255, 255, 0.2);
+}
+
+/* === Lists === */
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+ul li {
+  margin: 0.5rem 0;
+  color: #c5c6c7;
+}
+
+/* === Skill Grid === */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.8rem;
+}
+
+.skill {
+  background: #0b0c10;
+  padding: 0.7rem 1rem;
+  border-radius: 0.8rem;
+  text-align: center;
+  font-weight: 600;
+  border: 1px solid #45a29e;
+  transition: 0.3s ease;
+  color: #66fcf1;
+}
+
+.skill:hover {
+  background: #45a29e;
+  color: #0b0c10;
+  transform: scale(1.05);
+}
+
+/* === Links === */
+a {
+  color: #66fcf1;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  padding: 1.2rem;
+  font-size: 0.9rem;
+  color: #c5c6c7;
+  border-top: 1px solid #45a29e;
+  background: #0b0c10;
+}
